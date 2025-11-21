@@ -9,3 +9,4 @@ int main(){
     printf("the factorial is %d",result);
     return 0;
 }
+
